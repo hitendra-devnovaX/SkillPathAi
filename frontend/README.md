@@ -6,14 +6,6 @@ This repository contains the **Frontend** application, built with modern web tec
 
 ---
 
-## 📸 Screenshots
-
-| Landing Page | Chat App |
-| ------------ | -------- |
-| ![Landing Page](landing-page.png) | ![Chat App](chat-app.png) |
-
----
-
 ## ✨ Features
 
 - **AI-Powered Roadmaps:** Instantly generate personalized learning paths based on your specific goals.

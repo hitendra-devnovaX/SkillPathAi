@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CZcjcDnw.js";var t=e(),n=({error:e})=>(0,t.jsxs)(`div`,{className:`p-8 text-sm text-red-600`,children:[`Chat failed to load: `,String(e?.message??e)]});export{n as errorComponent};
